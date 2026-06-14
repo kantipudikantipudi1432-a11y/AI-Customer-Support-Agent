@@ -2,6 +2,8 @@
 
 An AI-powered Customer Support Agent built using Python, Google Gemini, Streamlit, and SQLite.
 
+https://satya-gopika-kantipudi-1462.streamlit.app/
+
 ## Features
 
 * AI-powered customer support using Gemini
